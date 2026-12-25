@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chip Launcher — Launcher de Minecraft</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: #14171c; color: #f1f5f9; min-height: 100vh; display: flex; flex-direction: column; }
+    
+    /* Cabeçalho */
+    header { background: #1c2026; border-bottom: 1px solid #2b313a; padding: 18px 8%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.4rem; font-weight: 800; color: #ffffff; letter-spacing: 0.5px; display: flex; align-items: center; gap: 10px; }
+    .logo span { color: #2ecc71; }
+    nav a { color: #94a3b8; text-decoration: none; margin-left: 24px; font-weight: 600; font-size: 0.95rem; transition: 0.2s; }
+    nav a:hover { color: #ffffff; }
+
+    /* Seção Principal (Hero) */
+    .hero { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 70px 20px; background: radial-gradient(circle at top, #1f2937 0%, #14171c 70%); }
+    .badge { background: rgba(46, 204, 113, 0.15); color: #2ecc71; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; border: 1px solid rgba(46, 204, 113, 0.3); }
+    .hero h1 { font-size: 3.2rem; font-weight: 800; margin-bottom: 16px; color: #ffffff; }
+    .hero p { font-size: 1.15rem; color: #94a3b8; max-width: 600px; line-height: 1.6; margin-bottom: 35px; }
+
+    /* Botão de Download estilo Legacy */
+    .btn-download { background: #2ecc71; color: #0f172a; text-decoration: none; font-size: 1.2rem; font-weight: 800; padding: 18px 42px; border-radius: 8px; display: inline-flex; align-items: center; gap: 12px; box-shadow: 0 8px 25px rgba(46, 204, 113, 0.3); transition: 0.2s; }
+    .btn-download:hover { background: #27ae60; transform: translateY(-2px); box-shadow: 0 12px 30px rgba(46, 204, 113, 0.45); }
+    .info-sys { margin-top: 14px; font-size: 0.85rem; color: #64748b; }
+
+    /* Recursos (Cards) */
+    .features { padding: 60px 8%; background: #181c22; border-top: 1px solid #2b313a; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+    .card { background: #1e232b; padding: 26px; border-radius: 10px; border: 1px solid #2b313a; }
+    .card h3 { font-size: 1.15rem; margin-bottom: 10px; color: #ffffff; }
+    .card p { font-size: 0.95rem; color: #94a3b8; line-height: 1.5; }
+
+    /* Como Instalar */
+    .guia { padding: 50px 8%; text-align: center; max-width: 800px; margin: 0 auto; }
+    .guia h2 { font-size: 1.8rem; margin-bottom: 20px; }
+    .guia-box { background: #1e232b; border: 1px solid #2b313a; border-radius: 10px; padding: 24px; text-align: left; color: #cbd5e1; line-height: 1.7; }
+
+    footer { background: #111317; text-align: center; padding: 22px; color: #64748b; font-size: 0.85rem; border-top: 1px solid #2b313a; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🟩 <span>CHIP</span> LAUNCHER</div>
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#como-instalar">Como Instalar</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">Versão 1.0 • Gratuito para Windows</div>
+    <h1>Chip Launcher</h1>
+    <p>O launcher leve, rápido e direto ao ponto. Jogue todas as versões do Minecraft com suporte automático a Fabric, NeoForge, Forge, mods e multiplayer offline.</p>
+    
+    <!-- COLOQUE O LINK DO SEU INSTALADOR AQUI EMBAIXO -->
+    <a href=https://www.mediafire.com/file/sjw4eznkiuselof/Instalar_ChipLauncher.exe/file" target="_blank" class="btn-download">
+      ⬇️ Baixar para Windows
+    </a>
+    <div class="info-sys">Windows 10 / 11 (64-bit) • Java automático incluso</div>
+  </section>
+
+  <section id="recursos" class="features">
+    <div class="card">
+      <h3>⚡ Java Automático</h3>
+      <p>Não precisa baixar Java separado. O Chip Launcher detecta e instala o Java exato para cada versão do jogo.</p>
+    </div>
+    <div class="card">
+      <h3>🧩 Fabric, NeoForge e Forge</h3>
+      <p>Escolha o carregador de mods direto na tela principal e adicione seus arquivos .jar com um clique.</p>
+    </div>
+    <div class="card">
+      <h3>🌐 Multiplayer Offline</h3>
+      <p>Entre com o nick que quiser e jogue online com seus amigos em servidores compatíveis sem complicação.</p>
+    </div>
+    <div class="card">
+      <h3>🚀 Leve e Sem Anúncios</h3>
+      <p>Interface limpa em tela cheia com gerenciador de memória RAM e salvamento local rápido.</p>
+    </div>
+  </section>
+
+  <section id="como-instalar" class="guia">
+    <h2>Como instalar no Windows</h2>
+    <div class="guia-box">
+      <p><strong>1.</strong> Clique no botão verde <strong>Baixar para Windows</strong> acima para baixar o <code>Instalar_ChipLauncher.exe</code>.</p>
+      <p><strong>2.</strong> Abra o instalador. Se o Windows Defender mostrar um aviso de proteção, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p>
+      <p><strong>3.</strong> Siga os passos na tela, abra o <strong>Chip Launcher</strong> pela Área de Trabalho, escolha seu nick e clique em <strong>Entrar no jogo</strong>!</p>
+    </div>
+  </section>
+
+  <footer>
+    Chip Launcher © 2026 • Projeto independente criado por ChipNaughter. Não afiliado à Mojang ou Microsoft.
+  </footer>
+
+</body>
+</html>
